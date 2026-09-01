@@ -1,3 +1,5 @@
+-- Aggretae Function
+
 use ali
 
 create table depart(
